@@ -1,0 +1,107 @@
+
+:root {
+  --bg: #0b0b0b;
+  --fg: #e6e6e6;
+  --muted: #9aa4ad;
+  --card: #111;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+html, body {
+  height: 100%;
+}
+
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas;
+               
+}
+
+
+.wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--muted);
+}
+
+
+.controls input[type="range"] {
+  vertical-align: middle;
+}
+
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+
+.panel {
+  background: var(--card);
+  border-radius: 16px;
+  padding: 12px;
+  box-shadow: var(--shadow);
+  min-height: 320px;
+}
+
+
+.panel h2 {
+  margin: 6px 0 10px 0;
+  font-size: 16px;
+  color: #cdd6f4;
+}
+
+
+#video {
+  width: 100%;
+  border-radius: 12px;
+  background: #000;
+  transform: scaleX(-1); /* Mirror effect (like a webcam preview) */
+}
+
+
+.view {
+  background: #000;
+  border-radius: 12px;
+  padding: 10px;
+  overflow: auto;
+  max-height: 70vh;
+}
+
+
+.view pre {
+  margin: 0;
+  line-height: 1.0;
+  white-space: pre;
+}
+
+
+.status {
+  margin-top: 12px;
+  color: var(--muted);
+}
+
+
+

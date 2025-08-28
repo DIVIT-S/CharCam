@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Live Webcam → Colored Text Art</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <h1>🎥 Live Webcam → Colored Text Art</h1>
+      <div class="controls">
+        <label>Columns <input id="cols" type="range" min="60" max="220" value="120"></label>
+        <span id="colsVal">120</span>
+        <label>Font px <input id="fontsize" type="range" min="6" max="18" value="10"></label>
+        <span id="fontsizeVal">10</span>
+        <label>FPS cap <input id="fps" type="range" min="5" max="30" value="15"></label>
+        <span id="fpsVal">15</span>
+        <button id="startBtn">Start</button>
+        <button id="stopBtn" disabled>Stop</button>
+        <button id="captureBtn" disabled>Capture</button>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="panel">
+        <h2>Preview</h2>
+        <video id="video" autoplay playsinline muted></video>
+      </section>
+
+      <section class="panel">
+        <h2>Text Art</h2>
+        <div id="view" class="view">Click "Start" to begin…</div>
+      </section>
+    </main>
+
+    <footer class="status" id="status">Status: idle</footer>
+  </div>
+
+  <canvas id="hiddenCanvas" style="display:none;"></canvas>
+  <script src="app.js"></script>
+</body>
+</html>
