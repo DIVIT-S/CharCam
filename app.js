@@ -144,7 +144,7 @@ function captureAsciiArt() {
   
   tempCanvas.toBlob(function(blob) {
     const link = document.createElement('a');
-    link.download = 'ascii-art.jpg';
+    link.download = 'character-image.jpg';
     link.href = URL.createObjectURL(blob);
     link.click();
     setTimeout(() => URL.revokeObjectURL(link.href), 1000);
